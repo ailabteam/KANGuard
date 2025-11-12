@@ -103,10 +103,10 @@ You will need to obtain these datasets and format them into CSV files with the r
 If you use KANGuard in your research, please cite our paper:
 
 ```bibtex
-@article{yourname2023kanguard,
+@article{Do2025kanguard,
   title={KANGuard: A Hybrid Kolmogorov-Arnold and Graph Neural Network for Phishing Detection},
-  author={Your Name and Co-authors},
-  journal={Journal of ...},
-  year={2023}
+  author={P.H Do and Co-authors},
+  journal={Expert Systems With Applications},
+  year={2025}
 }
 ```
